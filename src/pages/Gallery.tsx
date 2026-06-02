@@ -52,7 +52,7 @@ export function Gallery() {
 
       {/* Main Content Section */}
       <section className="py-24 md:py-32 px-4 md:px-6 max-w-7xl mx-auto w-full relative z-30 bg-alabaster rounded-t-[3rem] md:rounded-t-[5rem] -mt-16 md:-mt-24 shadow-[0_-20px_50px_rgba(0,0,0,0.2)] blur-0">
-        <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-gold/5 rounded-bl-[100%] pointer-events-none"></div>
+        <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-rosegold/5 rounded-bl-[100%] pointer-events-none"></div>
         
         <div className="relative z-10">
           <div className="flex flex-wrap justify-center gap-4 mb-16 md:mb-24">
@@ -60,7 +60,7 @@ export function Gallery() {
               <button
                 key={cat}
                 onClick={() => setActiveCategory(cat)}
-                className={`px-8 py-3 rounded-full uppercase tracking-wider text-xs transition-colors duration-500 font-medium ${activeCategory === cat ? 'bg-gold text-white drop-shadow-md' : 'bg-transparent text-charcoal/50 border border-charcoal/10 hover:border-gold hover:text-gold'}`}
+                className={`px-8 py-3 rounded-full uppercase tracking-wider text-xs transition-colors duration-500 font-medium ${activeCategory === cat ? 'bg-rosegold text-white drop-shadow-md' : 'bg-transparent text-charcoal/50 border border-charcoal/10 hover:border-rosegold hover:text-rosegold'}`}
               >
                 {cat}
               </button>
@@ -86,7 +86,7 @@ export function Gallery() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-charcoal/90 via-charcoal/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8">
                      <span className="text-white font-serif italic text-3xl drop-shadow-md transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500 font-light">{img.category}</span>
-                     <span className="text-gold uppercase tracking-[0.2em] text-[10px] mt-2 block opacity-0 group-hover:opacity-100 transition-opacity duration-700 delay-100">Bespoke Procedure</span>
+                     <span className="text-rosegold uppercase tracking-[0.2em] text-[10px] mt-2 block opacity-0 group-hover:opacity-100 transition-opacity duration-700 delay-100">Bespoke Procedure</span>
                   </div>
                 </motion.div>
               ))}

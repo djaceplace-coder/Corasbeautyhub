@@ -37,7 +37,7 @@ export function Navbar() {
                  }}
                />
                <span id="logo-fallback" className="hidden font-serif text-2xl md:text-3xl font-medium tracking-wide text-charcoal whitespace-nowrap bg-white/50 backdrop-blur-sm px-2 rounded-md">
-                  Cora's <span className="text-gold italic">Beauty Hub</span>
+                  Cora's <span className="text-rosegold italic">Beauty Hub</span>
                </span>
              </div>
           </Link>
@@ -45,11 +45,11 @@ export function Navbar() {
 
         <div className="absolute top-8 right-6 md:top-10 md:right-12 pointer-events-auto">
           <button
-            className="group flex flex-col items-center justify-center w-14 h-14 bg-white/80 backdrop-blur-md rounded-full shadow-[0_0_20px_rgba(0,0,0,0.05)] border border-charcoal/5 hover:border-gold hover:bg-white transition-all duration-500 z-[60]"
+            className="group flex flex-col items-center justify-center w-14 h-14 bg-white/80 backdrop-blur-md rounded-full shadow-[0_0_20px_rgba(0,0,0,0.05)] border border-charcoal/5 hover:border-rosegold hover:bg-white transition-all duration-500 z-[60]"
             onClick={() => setIsOpen(true)}
             aria-label="Open menu"
           >
-            <Menu className="w-6 h-6 text-charcoal group-hover:text-gold transition-colors duration-300" strokeWidth={1.5} />
+            <Menu className="w-6 h-6 text-charcoal group-hover:text-rosegold transition-colors duration-300" strokeWidth={1.5} />
           </button>
         </div>
       </header>
@@ -65,8 +65,8 @@ export function Navbar() {
             className="fixed inset-0 z-[70] bg-charcoal text-alabaster flex flex-col items-center justify-center"
           >
             {/* Ambient Background Elements */}
-            <div className="absolute top-0 right-0 w-1/2 h-full bg-gold/5 skew-x-[-20deg] transform origin-top-right pointer-events-none"></div>
-            <div className="absolute bottom-20 left-10 w-96 h-96 bg-gold/10 rounded-full blur-[120px] pointer-events-none"></div>
+            <div className="absolute top-0 right-0 w-1/2 h-full bg-rosegold/5 skew-x-[-20deg] transform origin-top-right pointer-events-none"></div>
+            <div className="absolute bottom-20 left-10 w-96 h-96 bg-rosegold/10 rounded-full blur-[120px] pointer-events-none"></div>
 
             <button
               className="absolute top-8 right-6 md:top-10 md:right-12 p-4 text-alabaster group"
@@ -87,9 +87,9 @@ export function Navbar() {
                 >
                   <Link
                     to={link.href}
-                    className="text-5xl md:text-7xl font-serif text-alabaster hover:text-gold transition-colors duration-500 font-light flex items-center gap-4 group"
+                    className="text-5xl md:text-7xl font-serif text-alabaster hover:text-rosegold transition-colors duration-500 font-light flex items-center gap-4 group"
                   >
-                    <span className="w-8 h-[2px] bg-gold scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-500 ease-out hidden md:block"></span>
+                    <span className="w-8 h-[2px] bg-rosegold scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-500 ease-out hidden md:block"></span>
                     {link.name}
                   </Link>
                 </motion.div>
@@ -104,7 +104,7 @@ export function Navbar() {
               >
                 <Link
                   to="/services"
-                  className="inline-block border border-gold/50 text-gold px-10 py-4 uppercase tracking-[0.2em] text-sm hover:bg-gold hover:text-charcoal transition-all duration-500 rounded-full"
+                  className="inline-block border border-rosegold/50 text-rosegold px-10 py-4 uppercase tracking-[0.2em] text-sm hover:bg-rosegold hover:text-charcoal transition-all duration-500 rounded-full"
                 >
                   Book Appointment
                 </Link>

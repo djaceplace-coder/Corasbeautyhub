@@ -11,7 +11,7 @@ export function PageLayout({ children }: { children: React.ReactNode }) {
   }, [pathname]);
 
   return (
-    <div className="min-h-screen flex flex-col bg-background selection:bg-gold-light selection:text-charcoal relative">
+    <div className="min-h-screen flex flex-col bg-background selection:bg-rosegold-light selection:text-charcoal relative">
       <Navbar />
       <main className="flex-grow pt-0">
         {children}

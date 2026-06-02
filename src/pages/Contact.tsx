@@ -36,14 +36,14 @@ export function Contact() {
 
       {/* Main Content Section */}
       <section className="py-24 md:py-32 px-4 md:px-6 max-w-7xl mx-auto w-full relative z-30 bg-alabaster rounded-t-[3rem] md:rounded-t-[5rem] -mt-16 md:-mt-24 shadow-[0_-20px_50px_rgba(0,0,0,0.2)] blur-0">
-        <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-gold/5 rounded-bl-[100%] pointer-events-none"></div>
+        <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-rosegold/5 rounded-bl-[100%] pointer-events-none"></div>
         
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 relative z-10 mt-10">
           
           <div className="space-y-16 lg:pt-10">
             <div className="space-y-12">
               <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="flex gap-6 items-start group">
-                <div className="w-12 h-12 rounded-full border border-charcoal/10 flex items-center justify-center shrink-0 group-hover:bg-gold group-hover:border-gold transition-colors duration-500">
+                <div className="w-12 h-12 rounded-full border border-charcoal/10 flex items-center justify-center shrink-0 group-hover:bg-rosegold group-hover:border-rosegold transition-colors duration-500">
                   <MapPin className="w-5 h-5 text-charcoal/60 group-hover:text-white transition-colors duration-500" />
                 </div>
                 <div>
@@ -53,7 +53,7 @@ export function Contact() {
               </motion.div>
               
               <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 }} className="flex gap-6 items-start group">
-                <div className="w-12 h-12 rounded-full border border-charcoal/10 flex items-center justify-center shrink-0 group-hover:bg-gold group-hover:border-gold transition-colors duration-500">
+                <div className="w-12 h-12 rounded-full border border-charcoal/10 flex items-center justify-center shrink-0 group-hover:bg-rosegold group-hover:border-rosegold transition-colors duration-500">
                   <Phone className="w-5 h-5 text-charcoal/60 group-hover:text-white transition-colors duration-500" />
                 </div>
                 <div>
@@ -63,7 +63,7 @@ export function Contact() {
               </motion.div>
               
               <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.2 }} className="flex gap-6 items-start group">
-                <div className="w-12 h-12 rounded-full border border-charcoal/10 flex items-center justify-center shrink-0 group-hover:bg-gold group-hover:border-gold transition-colors duration-500">
+                <div className="w-12 h-12 rounded-full border border-charcoal/10 flex items-center justify-center shrink-0 group-hover:bg-rosegold group-hover:border-rosegold transition-colors duration-500">
                   <Mail className="w-5 h-5 text-charcoal/60 group-hover:text-white transition-colors duration-500" />
                 </div>
                 <div>
@@ -73,7 +73,7 @@ export function Contact() {
               </motion.div>
 
               <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.3 }} className="flex gap-6 items-start group">
-                <div className="w-12 h-12 rounded-full border border-charcoal/10 flex items-center justify-center shrink-0 group-hover:bg-gold group-hover:border-gold transition-colors duration-500">
+                <div className="w-12 h-12 rounded-full border border-charcoal/10 flex items-center justify-center shrink-0 group-hover:bg-rosegold group-hover:border-rosegold transition-colors duration-500">
                   <Clock className="w-5 h-5 text-charcoal/60 group-hover:text-white transition-colors duration-500" />
                 </div>
                 <div>
@@ -88,8 +88,8 @@ export function Contact() {
              initial={{ opacity: 0, scale: 0.95 }} whileInView={{ opacity: 1, scale: 1 }} viewport={{ once: true }} transition={{ duration: 0.8 }}
              className="bg-charcoal text-alabaster p-10 md:p-14 lg:p-16 rounded-[2rem] md:rounded-[3rem] shadow-[0_20px_50px_rgba(0,0,0,0.15)] relative overflow-hidden flex flex-col justify-center h-full min-h-[500px]"
           >
-            <div className="absolute inset-0 bg-gold/5 mix-blend-overlay"></div>
-            <div className="absolute top-0 right-0 w-64 h-64 bg-gold/10 rounded-full blur-[80px] pointer-events-none"></div>
+            <div className="absolute inset-0 bg-rosegold/5 mix-blend-overlay"></div>
+            <div className="absolute top-0 right-0 w-64 h-64 bg-rosegold/10 rounded-full blur-[80px] pointer-events-none"></div>
             
             <div className="relative z-10">
               <h3 className="font-serif text-4xl md:text-5xl mb-6 font-light drop-shadow-md">Connect Direct</h3>
@@ -101,9 +101,9 @@ export function Contact() {
                 href="https://wa.me/2348169127151" 
                 target="_blank" 
                 rel="noreferrer"
-                className="group flex flex-col items-center justify-center p-8 bg-white/10 backdrop-blur-md border border-white/20 hover:bg-gold hover:border-gold transition-all duration-500 rounded-full hover:shadow-[0_0_40px_rgba(212,175,55,0.3)] w-full relative overflow-hidden"
+                className="group flex flex-col items-center justify-center p-8 bg-white/10 backdrop-blur-md border border-white/20 hover:bg-rosegold hover:border-rosegold transition-all duration-500 rounded-full hover:shadow-[0_0_40px_rgba(212,175,55,0.3)] w-full relative overflow-hidden"
               >
-                <div className="absolute inset-0 bg-gold scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-500 ease-out"></div>
+                <div className="absolute inset-0 bg-rosegold scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-500 ease-out"></div>
                 <span className="uppercase tracking-[0.2em] text-[10px] md:text-xs mb-3 text-white/70 group-hover:text-charcoal/70 transition-colors relative z-10 hidden md:block">Concierge Service</span>
                 <span className="font-serif text-2xl md:text-3xl text-white group-hover:text-charcoal transition-colors flex items-center gap-4 relative z-10 drop-shadow-md">
                    Message on WhatsApp <ArrowRight className="w-6 h-6 group-hover:translate-x-2 transition-transform" />

@@ -8,17 +8,17 @@
   
   --color-alabaster: #FAFAF7; /* Brighter, purer white for popping contrast */
   --color-charcoal: #0F0F0F; /* Ultra deep black/charcoal */
-  --color-gold: #D4AF37; /* Metallic popping gold! */
-  --color-gold-light: #F9F4E8; /* Soft golden cream */
+  --color-rosegold: #C8A57A; /* Warm golden hue, sophisticated and not too yellow */
+  --color-rosegold-light: #F8F4ED; /* Soft creamy gold */
 
   --color-background: var(--color-alabaster);
   --color-foreground: var(--color-charcoal);
-  --color-primary: var(--color-gold);
+  --color-primary: var(--color-rosegold);
 }
 
 @layer base {
   body {
-    @apply bg-alabaster text-charcoal font-sans antialiased selection:bg-gold-light selection:text-charcoal overflow-x-hidden;
+    @apply bg-alabaster text-charcoal font-sans antialiased selection:bg-rosegold-light selection:text-charcoal overflow-x-hidden;
   }
   
   h1, h2, h3, h4, h5, h6 {
@@ -37,18 +37,18 @@
 
 /* Custom Day Picker Styling to match aesthetic */
 .rdp-root {
-  --rdp-accent-color: var(--color-gold);
-  --rdp-background-color: var(--color-gold-light);
+  --rdp-accent-color: var(--color-rosegold);
+  --rdp-background-color: var(--color-rosegold-light);
   --rdp-font-family: var(--font-sans);
   margin: 0;
 }
 .rdp-day_selected {
-  @apply !bg-gold !text-charcoal font-medium hover:!bg-gold/90 hover:!text-charcoal;
+  @apply !bg-rosegold !text-charcoal font-medium hover:!bg-rosegold/90 hover:!text-charcoal;
 }
 .rdp-day:hover:not(.rdp-day_selected) {
-  @apply !bg-gold-light/30;
+  @apply !bg-rosegold-light/30;
 }
 .rdp-button:focus-visible:not([disabled]) {
-    outline: 2px solid var(--color-gold);
+    outline: 2px solid var(--color-rosegold);
     outline-offset: 2px;
 }
